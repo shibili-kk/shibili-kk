@@ -5,7 +5,7 @@ I'm a B.Tech **Artificial Intelligence & Data Science** student (with a minor in
 ---
 
 ### 🚀 What I'm Focused On
-- 🤖 Building AI-powered assistants and everyday productivity tools
+- 🤖 Building AI-powered assistants and practical productivity tools
 - 💻 Practicing Python and Data Structures & Algorithms (DSA)
 - 🌐 Preparing to contribute to open-source projects
 
@@ -18,12 +18,15 @@ I'm a B.Tech **Artificial Intelligence & Data Science** student (with a minor in
 
 ---
 
-### 📌 Featured Projects
+### 📌 Active & Featured Projects
 - **Campus360** — A centralized student academic companion web app built with Python and Streamlit for tracking academics, tasks, and AI-assisted study workflows.
-- **Personal AI Assistant** — A voice-enabled assistant integrated with the Gemini API for managing daily routines and tasks.
-- **Habit & Routine Tracker** — A personal productivity web app for tracking daily goals and consistency.
+- **Jarvis (Personal AI Assistant)** — A voice-enabled personal AI assistant integrated with the Gemini API for managing daily tasks, schedules, and workflows.
+- **Habit & Routine Tracker** — A cross-device personal productivity web app for managing daily routines, mandatory checklists, and consistency.
 
-*(Project repositories and live demos coming soon as I clean up and publish my code!)*
+### 🔭 Building Next
+- **AI Mock Interviewer** — An interactive AI interview simulator designed to help students practice expected technical and HR questions with realistic follow-ups and feedback.
+
+*(Repositories and live demos are being cleaned up and published soon!)*
 
 ---
 
