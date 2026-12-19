@@ -15,7 +15,7 @@ I'm a B.Tech **Artificial Intelligence & Data Science** student (with a minor in
 - **Tools & Platforms:** Git, GitHub, VS Code, Gemini API
 
 ### 📌 Active & Featured Projects
-- **[Campus360](YOUR-REPO-LINK)** — A centralized student academic companion web app built with Python and Streamlit for tracking academics, tasks, and AI-assisted study workflows.
+- **[University360 — AI Student Academic Companion](YOUR-REPO-LINK)** — A centralized student academic companion web app built with Python and Streamlit for tracking academics, tasks, and AI-assisted study workflows.
 - **[Jarvis (Personal AI Assistant)](YOUR-REPO-LINK)** — A voice-enabled personal AI assistant integrated with the Gemini API for managing daily tasks, schedules, and workflows.
 - **[Habit & Routine Tracker](YOUR-REPO-LINK)** — A cross-device personal productivity web app for managing daily routines, mandatory checklists, and consistency.
 
