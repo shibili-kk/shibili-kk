@@ -15,7 +15,7 @@ I'm a B.Tech **Artificial Intelligence & Data Science** student (with a minor in
 - **Tools & Platforms:** Git, GitHub, VS Code, Gemini API
 
 ### 📌 Active & Featured Projects
-- - **[Avenlyra](https://github.com/shibili-kk/Avenlyra)** — An AI-powered student academic companion web app built with Python and Streamlit for tracking academics, tasks, and study workflows.
+- **[Avenlyra](https://github.com/shibili-kk/Avenlyra)** — An AI-powered student academic companion web app built with Python and Streamlit for tracking academics, tasks, and study workflows.
 - **[Jarvis (Personal AI Assistant)](YOUR-REPO-LINK)** — A voice-enabled personal AI assistant integrated with the Gemini API for managing daily tasks, schedules, and workflows.
 - **[Habit & Routine Tracker](YOUR-REPO-LINK)** — A cross-device personal productivity web app for managing daily routines, mandatory checklists, and consistency.
 
